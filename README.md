@@ -31,5 +31,3 @@ Biçimler: `virgul`, `bosluk`, `etiket`.
     python -m pytest tests -q
 Ayrıştırıcı, tampon, CSV/Excel ve sahte cihazla uçtan uca arayüz akışı test edilir.
 
-## Lisans
-MIT

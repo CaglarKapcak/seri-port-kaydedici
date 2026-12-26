@@ -4,6 +4,8 @@ import time
 from datetime import datetime
 
 import numpy as np
+import os as _os
+_os.environ.setdefault("PYQTGRAPH_QT_LIB", "PySide6")      # sistemde PyQt de kuruluysa pyqtgraph yanlış bağlamayı seçmesin
 import pyqtgraph as pg
 from PySide6.QtCore import QObject, Qt, QTimer, Signal
 from PySide6.QtGui import QAction, QColor
